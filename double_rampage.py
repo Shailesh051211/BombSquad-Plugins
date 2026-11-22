@@ -103,7 +103,7 @@ class DoubleRampage(Rampage):
     @classmethod
     def get_play_types(cls) -> list[str]:
         """Return valid play types for this map."""
-        return ["melee", "team_flag", "conquest", "keep_away"]
+        return ["melee", "team_flag", "keep_away"]
 
     def __init__(self):
         super().__init__()
