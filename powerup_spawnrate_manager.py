@@ -18,8 +18,7 @@ from typing import override
 
 import bauiv1 as bui
 import bascenev1 as bs
-from bascenev1lib.actor import powerupbox as stdpbx
-
+import bascenev1lib.actor.powerupbox as stdpbx
 from bauiv1lib import popup
 
 # unhealthy way to define :)
