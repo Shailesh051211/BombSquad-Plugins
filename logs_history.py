@@ -290,7 +290,7 @@ class ShowLogsWindow(bui.MainWindow):
         btnslen = len(_copies_btns)
         for idx in range(btnslen):
             up_widget = self._back_btn if idx == 0 else _copies_btns[idx-1]
-            down_widget = None if idx == btnslen - 1 else _copies_btns[idx-1]
+            down_widget = None if idx == btnslen - 1 else _copies_btns[idx+1]
             bui.widget(
                 edit=_copies_btns[idx],
                 up_widget=up_widget, down_widget=down_widget
